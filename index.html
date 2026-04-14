@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <title>Matricula Universitaria</title>
+    <link rel="stylesheet" href="styles.css">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1 id="titulo">Sistema de Matricula Universitaria</h1>
+
+        <div class="formulario">
+
+            <div class="campo">
+                <label for="txtNombre">Nombre del Estudiante: </label>
+                <input type="text" id="txtNombre" placeholder="Ingrese el nombre">
+            </div>
+
+            <div class="campo">
+                <label for="txtCarrera">Carrera: </label>
+                <select id="txtCarrera">
+                    <option value="">Seleccione la carrera</option>
+                    <option value="Ingeniería">Ingenieria</option>
+                    <option value="Derecho">Derecho</option>
+                    <option value="Medicina">Medicina</option>
+                </select>
+            </div>
+
+            <div class="campo">
+                <label for="txtClases">Cantidad de Clases: </label>
+                <input type="number" id="txtClases" placeholder="Ingrese la cantidad de clases">
+            </div>
+
+            <div class="campo">
+                <label for="txtCosto">Costo por Clase: </label>
+                <input type="number" id="txtCosto" placeholder="Ingrese el costo por clase">
+            </div>
+
+            <div class="campo boton">
+                <button id="btnAgregar">Matricular</button>
+            </div>
+
+        </div>
+
+        <p id="mensaje" class="mensaje"></p>
+
+    </div>
+
+    <div class="card">
+
+        <h2>Listado de Matrículas</h2>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>#</th>
+                    <th>Estudiante</th>
+                    <th>Carrera</th>
+                    <th>Clases</th>
+                    <th>Costo Clase</th>
+                    <th>Subtotal</th>
+                    <th>Total</th>
+                </tr>
+            </thead>
+
+            <tbody id="detalleMatricula"></tbody>
+        </table>
+
+    </div>
+
+    <div class="card resumen">
+
+        <p><strong>Total estudiantes: </strong> <span id="lblTotalE">0</span></p>
+        <p><strong>Total recaudado: </strong> <span id="lblTotalR">0</span></p>
+        <p><strong>Carrera mas matriculada: </strong> <span id="lblCarrera">0</span></p>
+
+    </div>
+
+    <script src="renderer.js"></script>
+
+</body>
+
+</html>
